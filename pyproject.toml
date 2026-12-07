@@ -1,10 +1,7 @@
 [build-system]
 requires = [
-    "setuptools>=84.2.1; python_version >= '3.10'",
-    "setuptools>=82.0.1; python_version >= '3.9' and python_version < '3.10'",
-    "setuptools>=61.0; python_version < '3.9'",
-    "wheel>=0.48.0; python_version >= '3.9'",
-    "wheel; python_version < '3.9'",
+    "setuptools>=84.2.1",
+    "wheel>=0.48.0",
 ]
 build-backend = "setuptools.build_meta"
 
@@ -13,7 +10,7 @@ name = "alert-axolotl-evo"
 version = "1.0.0"
 description = "Deterministic genetic programming for evolving interpretable alert rules"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 license = "MIT"
 authors = [
     {name = "Justin"}
@@ -23,8 +20,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -32,7 +27,7 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-yaml = ["pyyaml>=6.0.3"]
+yaml = ["pyyaml>=6.0.4"]
 
 [project.scripts]
 alert-axolotl-evo = "alert_axolotl_evo.cli:main"
@@ -51,7 +46,7 @@ python_functions = ["test_*"]
 
 [tool.ruff]
 line-length = 110
-target-version = "py38"
+target-version = "py310"
 extend-exclude = ["examples", "docs"]
 
 [tool.ruff.lint]

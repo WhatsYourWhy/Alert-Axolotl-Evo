@@ -2,6 +2,12 @@
 
 All notable changes to Alert-Axolotl-Evo will be documented in this file.
 
+## [Unreleased] - Dependency & CI updates
+
+### Changed
+- Optional YAML extra now requires `pyyaml>=6.0.4`
+- Minimum supported Python raised to 3.10 (drops EOL 3.8/3.9; aligns with PyYAML 6.0.4 and current GitHub Actions runners)
+
 ## [Unreleased] - Semantic Firewall & Evidence Validity System
 
 ### Added

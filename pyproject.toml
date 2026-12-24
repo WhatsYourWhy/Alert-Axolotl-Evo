@@ -27,7 +27,7 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-yaml = ["pyyaml>=6.0.4"]
+yaml = ["pyyaml>=6.0.5"]
 
 [project.scripts]
 alert-axolotl-evo = "alert_axolotl_evo.cli:main"
